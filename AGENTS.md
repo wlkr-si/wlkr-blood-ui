@@ -1,5 +1,7 @@
 # wlkr-blood-ui
 
+**Change nothing here.** This moved to [wlkr-si/prism](https://github.com/wlkr-si/prism) under `desktop/` and is archived. On Shane's Mac that is the `prism` folder beside this one. Read `desktop/AGENTS.md` there. What follows is kept as it was.
+
 The window every WLKR.SI Mac app starts from, in Blood. Read [DESIGN.md](DESIGN.md) before you change anything a person sees, and [README.md](README.md) for how an app uses the package and for every command.
 
 - **Values have two homes.** `pkg/wlkr_ui/tokens.blood` is generated from [wlkr/ui](https://github.com/wlkr-si/ui), so never edit it by hand. `pkg/wlkr_ui/native.blood` holds the sizes only a Mac window needs. Nothing else holds a raw number.

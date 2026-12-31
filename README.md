@@ -1,5 +1,16 @@
 # wlkr-blood-ui
 
+**This moved.** It is Prism macOS now, in [wlkr-si/prism](https://github.com/wlkr-si/prism/tree/main/desktop), with its whole history. Start at [wlkr.si/prism/macos](https://wlkr.si/prism/macos).
+
+| Here | There |
+| --- | --- |
+| `pkg/wlkr_ui`, `wlkr_ui` | `desktop/pkg/prism`, `prism` |
+| `pkg/wlkr_knobs`, `wlkr_knobs` | `desktop/pkg/prism_knobs`, `prism_knobs` |
+| `pkg/wlkr_check`, `wlkr_check` | `desktop/pkg/prism_check`, `prism_check` |
+| `wlkr_ui.Prism` | `prism.Values` |
+
+Nothing here changes any more. What follows is how it was on the day it moved.
+
 The window every WLKR.SI Mac app starts from, in [Blood](https://github.com/anomalyco/blood) and its native UI. A side rail with search and tabs, pages of settings or pages an app draws itself, light and dark, all of it reachable by keyboard and by command.
 
 <picture>
